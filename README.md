@@ -10,7 +10,7 @@ Giftwrap is a Christmas-themed web-based board game. Compete with a friend or a 
 - The player with the most gifts on the board after 20 turns wins!
 
 ## Where to play
-- You can play at https://r3sgame.github.io/giftwrap
+- You can play at https://r3donic.github.io/giftwrap
 - Yes, no installation is needed.
 
 Please have fun.
